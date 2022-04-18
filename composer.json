@@ -1,0 +1,7 @@
+{
+    "name": "Miniontoby/minecraft-server-status-handler",
+    "description": "Handler for Lukasss93's PHP library to check Minecraft Servers Status",
+    "require": {
+        "lukasss93/minecraft-server-status": "^2.0"
+    }
+}
